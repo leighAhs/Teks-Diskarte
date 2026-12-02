@@ -4,17 +4,17 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "GameSceneSetting")]
 public class GameSceneSetting : ScriptableObject
 {
-    static GameSceneSetting GameDate;
+    static GameSceneSetting GameData;
 
     public static GameSceneSetting data
     {
         get
         {
-            if (GameDate == null)
+            if (GameData == null)
             {
-                GameDate = Resources.Load<GameSceneSetting>("GameSceneSetting");
+                GameData = Resources.Load<GameSceneSetting>("GameSceneSetting");
             }
-            return GameDate;
+            return GameData;
         }
     }
     public GamePlayerData[] gamePlayerData;
@@ -25,6 +25,7 @@ public class GameSceneSetting : ScriptableObject
 public class GamePlayerData
 {
     public string name;
+    public int health;
     public int currentTotalCards;
     public List<GameObject> currentCards;
     public List<GameObject> totalCards;

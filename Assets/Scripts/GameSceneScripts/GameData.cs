@@ -32,11 +32,27 @@ public class GameData : MonoBehaviour
     {
         playerLife.text = PlayerHealth.ToString();
         enemyLife.text = EnemyHealth.ToString();
+
+        for(int i = 0; i < GameSceneSetting.data.teksCardData.Length; i++)
+        {
+            GameSceneSetting.data.teksCardData[i].cardRarity = null;
+            GameSceneSetting.data.teksCardData[i].teksAbility = null;
+            GameSceneSetting.data.teksCardData[i].attackCount = 0;
+            GameSceneSetting.data.teksCardData[i].blockCount = 0;
+            GameSceneSetting.data.teksCardData[i].healCount = 0;
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
+
+        playerLife.text = PlayerHealth.ToString();
+        enemyLife.text = EnemyHealth.ToString();
+
+        GameSceneSetting.data.gamePlayerData[0].health = PlayerHealth;
+        GameSceneSetting.data.gamePlayerData[1].health = EnemyHealth;
+
         PlayerTeksDataChecker();
         EnemyTeksDataChecker();
     }
@@ -78,6 +94,12 @@ public class GameData : MonoBehaviour
             playerCardRarity.text = rarity;
             playerTeksAbility.text = ability;
             playerTeksAbilityCount.text = abilityCount.ToString();
+
+            GameSceneSetting.data.teksCardData[0].cardRarity = playerTeksScript.rarity;
+            GameSceneSetting.data.teksCardData[0].teksAbility = playerTeksScript.ability;
+            GameSceneSetting.data.teksCardData[0].attackCount = playerTeksScript.attackCount;
+            GameSceneSetting.data.teksCardData[0].blockCount = playerTeksScript.blockCount;
+            GameSceneSetting.data.teksCardData[0].healCount = playerTeksScript.addLifeCount;
         }
 
     }
@@ -119,6 +141,12 @@ public class GameData : MonoBehaviour
             enemyCardRarity.text = rarity;
             enemyTeksAbility.text = ability;
             enemyTeksAbilityCount.text = abilityCount.ToString();
+
+            GameSceneSetting.data.teksCardData[1].cardRarity = enemyTeksScript.rarity;
+            GameSceneSetting.data.teksCardData[1].teksAbility = enemyTeksScript.ability;
+            GameSceneSetting.data.teksCardData[1].attackCount = enemyTeksScript.attackCount;
+            GameSceneSetting.data.teksCardData[1].blockCount = enemyTeksScript.blockCount;
+            GameSceneSetting.data.teksCardData[1].healCount = enemyTeksScript.addLifeCount;
         }
 
     }

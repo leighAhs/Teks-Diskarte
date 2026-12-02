@@ -10,27 +10,29 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2c8a3656626ee74a9bca2adb65a2aef, type: 3}
-  m_Name: PlayersSetting
+  m_Name: GameSceneSetting
   m_EditorClassIdentifier: 
   gamePlayerData:
-  - name: Bot
-    currentTotalCards: 0
+  - name: Player
+    health: 10
+    currentTotalCards: 9
     currentCards: []
     totalCards: []
-  - name: Player
-    currentTotalCards: 0
+  - name: Enemy
+    health: 9
+    currentTotalCards: 9
     currentCards: []
     totalCards: []
   teksCardData:
   - cardHolderName: Player
-    cardRarity: 
-    teksAbility: 
+    cardRarity: Common
+    teksAbility: Block
     attackCount: 0
-    blockCount: 0
+    blockCount: 1
     healCount: 0
   - cardHolderName: Enemy
-    cardRarity: 
-    teksAbility: 
-    attackCount: 0
+    cardRarity: Common
+    teksAbility: Attack
+    attackCount: 1
     blockCount: 0
     healCount: 0

@@ -1,5 +1,4 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -38,27 +37,8 @@ public class ButtonFunctions : MonoBehaviour
             }
         }
 
-        StartCoroutine(enemyPickRandomCard());
-
     }
-    IEnumerator enemyPickRandomCard()
-    {
-        int random = Random.Range(1, 6);
-        if (enemyTeksDeck.transform.childCount != 0)
-        {
-            Debug.Log("The random Time is: " + random);
-
-            yield return new WaitForSeconds(random);
-            int randomEnemyTeks = Random.Range(0, enemyTeksDeck.transform.childCount);
-
-            GameObject child = enemyTeksDeck.transform.GetChild(randomEnemyTeks).gameObject;
-
-            child.transform.SetParent(null);
-            child.name = "EnemyTeks";
-
-            GameController.enemyIsDropping = true;
-        }
-    }
+    
 
     void OnPanelButtonClick()
     {

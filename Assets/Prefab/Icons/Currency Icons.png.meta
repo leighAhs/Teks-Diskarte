@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 0ae5b7014f8d5d442838dada00cd35f8
+guid: 7c409c1f2ca1d1a4e8d075925907984e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9064726723709347183
-    second: Gemini_Generated_Image_ain8veain8veain8_0
+      213: 1642438056114971922
+    second: Currency Icons_0
+  - first:
+      213: 2882281255294767977
+    second: Currency Icons_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +103,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Gemini_Generated_Image_ain8veain8veain8_0
+      name: Currency Icons_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1239
-        height: 848
+        x: 201
+        y: 181
+        width: 384
+        height: 387
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +118,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 19a505f521f933280800000000000000
-      internalID: -9064726723709347183
+      spriteID: 215e054c5bc1bc610800000000000000
+      internalID: 1642438056114971922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Currency Icons_1
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 145
+        width: 322
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9639c9cd78beff720800000000000000
+      internalID: 2882281255294767977
       vertices: []
       indices: 
       edges: []
@@ -135,7 +160,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Gemini_Generated_Image_ain8veain8veain8_0: -9064726723709347183
+      Currency Icons_0: 1642438056114971922
+      Currency Icons_1: 2882281255294767977
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

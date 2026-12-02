@@ -46,17 +46,22 @@ public class Teks : MonoBehaviour
             }
         }
 
-        if (playerDropTeksPosition != null && transform.position == playerDropTeksPosition.transform.position)
+        if (gameObject.name == "PlayerTeks" &&
+            playerDropTeksPosition != null &&
+            playerOnDrop &&
+            transform.position == playerDropTeksPosition.transform.position)
         {
             GameController.enemyTurn = true;
+            GameController.teksChecking = true;
             playerOnDrop = false;
-            Invoke("destroy", 3f);
+            GameController.playerTurn = false;
+            button.enabled = false;
+            GameController.enemyTurn = true;
         }
     }
 
     private void OnMouseDown()
     {
-        Debug.Log("Mouse0 key pressed");
         anim.Play("TeksRotation");
     }
 
