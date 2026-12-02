@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: b7b14c9a6339d7e45aef801350718b76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2690435900626544107
+    second: TeksCards_0
+  - first:
+      213: -379141372760264498
+    second: TeksCards_1
+  - first:
+      213: -2748965953410222234
+    second: TeksCards_2
+  - first:
+      213: 1370228307679921228
+    second: TeksCards_3
+  - first:
+      213: -6486598794831372011
+    second: TeksCards_4
+  - first:
+      213: -4281173222508986295
+    second: TeksCards_5
+  - first:
+      213: -4520796200917933448
+    second: TeksCards_6
+  - first:
+      213: 6023779045919827502
+    second: TeksCards_7
+  - first:
+      213: 4906507666307582755
+    second: TeksCards_8
+  - first:
+      213: 5249913832166189898
+    second: TeksCards_9
+  - first:
+      213: 6087338831244837769
+    second: TeksCards_10
+  - first:
+      213: 5694552636363410498
+    second: TeksCards_11
+  - first:
+      213: -2392518994065505695
+    second: TeksCards_12
+  - first:
+      213: 5627469373449470405
+    second: TeksCards_13
+  - first:
+      213: 7637890392317150705
+    second: TeksCards_14
+  - first:
+      213: -6382830080004454679
+    second: TeksCards_15
+  - first:
+      213: 8970935920630288617
+    second: TeksCards_16
+  - first:
+      213: 4176569569070213490
+    second: TeksCards_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TeksCards_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 638
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a523c8dc6a9aad0800000000000000
+      internalID: -2690435900626544107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_1
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 647
+        width: 116
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec078f42ee40dbaf0800000000000000
+      internalID: -379141372760264498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 649
+        width: 115
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667375fa706b9d9d0800000000000000
+      internalID: -2748965953410222234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_3
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 649
+        width: 116
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c444274d267040310800000000000000
+      internalID: 1370228307679921228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_4
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 648
+        width: 116
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511699973c8faf5a0800000000000000
+      internalID: -6486598794831372011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 515
+        width: 229
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940007203a73694c0800000000000000
+      internalID: -4281173222508986295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 520
+        width: 192
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872e956bec7e241c0800000000000000
+      internalID: -4520796200917933448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_7
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 520
+        width: 193
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e262e7d7023c89350800000000000000
+      internalID: 6023779045919827502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 507
+        width: 596
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b8ef90aba671440800000000000000
+      internalID: 4906507666307582755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 171
+        width: 247
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4becaba0d07bd840800000000000000
+      internalID: 5249913832166189898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_10
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 190
+        width: 188
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9834ac73a629a7450800000000000000
+      internalID: 6087338831244837769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_11
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 190
+        width: 188
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c8435a37d170f40800000000000000
+      internalID: 5694552636363410498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_12
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 190
+        width: 188
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162c958a6a01cced0800000000000000
+      internalID: -2392518994065505695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_13
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 190
+        width: 188
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c188dc5499c81e40800000000000000
+      internalID: 5627469373449470405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_14
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 190
+        width: 188
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5ce6338dc3ff960800000000000000
+      internalID: 7637890392317150705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_15
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 76
+        width: 131
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e608a32cd1ab67a0800000000000000
+      internalID: -6382830080004454679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_16
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 67
+        width: 83
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0d5f390ba2f7c70800000000000000
+      internalID: 8970935920630288617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeksCards_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 80
+        width: 243
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279e22805e726f930800000000000000
+      internalID: 4176569569070213490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TeksCards_0: -2690435900626544107
+      TeksCards_1: -379141372760264498
+      TeksCards_10: 6087338831244837769
+      TeksCards_11: 5694552636363410498
+      TeksCards_12: -2392518994065505695
+      TeksCards_13: 5627469373449470405
+      TeksCards_14: 7637890392317150705
+      TeksCards_15: -6382830080004454679
+      TeksCards_16: 8970935920630288617
+      TeksCards_17: 4176569569070213490
+      TeksCards_2: -2748965953410222234
+      TeksCards_3: 1370228307679921228
+      TeksCards_4: -6486598794831372011
+      TeksCards_5: -4281173222508986295
+      TeksCards_6: -4520796200917933448
+      TeksCards_7: 6023779045919827502
+      TeksCards_8: 4906507666307582755
+      TeksCards_9: 5249913832166189898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

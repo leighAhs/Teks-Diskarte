@@ -167,7 +167,7 @@ GameObject:
   - component: {fileID: 261597338}
   - component: {fileID: 261597339}
   m_Layer: 0
-  m_Name: Banner
+  m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
