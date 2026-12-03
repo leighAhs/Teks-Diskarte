@@ -4,6 +4,9 @@ using UnityEngine.SceneManagement;
 
 public class ButtonFunctions : MonoBehaviour
 {
+
+    [SerializeField] RectTransform canvasParent;
+
     [SerializeField] GameObject teks;
     GameController gameController;
     GameObject controller;
@@ -31,7 +34,7 @@ public class ButtonFunctions : MonoBehaviour
                 if (child.activeSelf)
                 {
                     child.name = "PlayerTeks";
-                    child.transform.SetParent(null);
+                    child.transform.SetParent(canvasParent.transform);
                     Teks.playerOnDrop = true;
                 }
             }

@@ -6,6 +6,8 @@ using System.Collections;
 
 public class GameController : MonoBehaviour
 {
+    [SerializeField] GameObject canvasParent;
+
     [SerializeField] public int playerTeksActiveIndex = 0;
     [SerializeField] public static int enemyTeksActiveIndex = 0;
     [SerializeField] public static int totalOnhandTeks;
@@ -101,7 +103,7 @@ public class GameController : MonoBehaviour
 
             GameObject child = enemyTeksDeck.transform.GetChild(randomEnemyTeks).gameObject;
 
-            child.transform.SetParent(null);
+            child.transform.SetParent(canvasParent.transform);
             child.name = "EnemyTeks";
 
             button.enabled = false;
@@ -199,12 +201,13 @@ public class GameController : MonoBehaviour
         int random = UnityEngine.Random.Range(1, 6);
         if (enemyTeksDeck.transform.childCount != 0)
         {
+            Debug.Log(random);
             yield return new WaitForSeconds(random);
             int randomEnemyTeks = UnityEngine.Random.Range(0, enemyTeksDeck.transform.childCount);
 
             GameObject child = enemyTeksDeck.transform.GetChild(randomEnemyTeks).gameObject;
 
-            child.transform.SetParent(null);
+            child.transform.SetParent(canvasParent.transform);
             child.name = "EnemyTeks";
 
             enemyIsDropping = true;
@@ -257,7 +260,7 @@ public class GameController : MonoBehaviour
             
             if(enemyAttack > 0 && playerBlock <= 0)
             {
-                GameData.EnemyHealth -= playerAttack;
+                GameData.PlayerHealth -= enemyAttack;
             } 
 
             if(playerBlock > 0 && enemyAttack > 0)
@@ -284,7 +287,17 @@ public class GameController : MonoBehaviour
                 }
             }
 
-            Destroy(playerTeks);
+            if (playerHeal > 0)
+            {
+                GameData.PlayerHealth += playerHeal;
+            }
+
+            if (enemyHeal > 0)
+            {
+                GameData.EnemyHealth -= enemyHeal;
+            }
+
+                Destroy(playerTeks);
             Destroy(enemyTeks);
             teksChecking = false;
         }

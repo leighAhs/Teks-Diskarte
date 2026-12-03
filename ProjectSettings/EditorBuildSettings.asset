@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/InventoryAndPickPamato.unity
     guid: cb551c4ea1ff9f34e8ca86a7a06b68f5
+  - enabled: 1
+    path: Assets/Scenes/Shop.unity
+    guid: cf695e0272848a44e951366fa44af252
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
